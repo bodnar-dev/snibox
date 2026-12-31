@@ -1,5 +1,12 @@
 GEM
   remote: https://rubygems.org/
+  remote: https://patch.socket.dev/patch-registry/gem/7720a02d-30b3-4058-a66a-9045457d2c65/889375a2-96c7-4314-bf3e-9b1d332c53c2/
+  remote: https://patch.socket.dev/patch-registry/gem/8e7a137a-f009-4aa9-8ec5-c24a10ae5133/c887a9db-8975-4059-abae-1114fb84b06d/
+  remote: https://patch.socket.dev/patch-registry/gem/3bf0c508-7187-4bfd-bb7b-f315cb02fbbf/246f06b5-fe7d-425a-9094-e808f22e6893/
+  remote: https://patch.socket.dev/patch-registry/gem/63312ab8-1410-4aab-8f28-b8280066428b/714aecd5-df68-4b61-8b01-190c3b92fba5/
+  remote: https://patch.socket.dev/patch-registry/gem/6520f8bd-079c-405e-a8f5-b14ddc57fd80/ad3eca65-c13c-48e1-b576-ed231aff84cf/
+  remote: https://patch.socket.dev/patch-registry/gem/8ed4690f-bb5e-40ac-8a9c-3f178aff6ebb/2d0444a3-9dc5-4742-9f54-4e63048ba7ee/
+  remote: https://patch.socket.dev/patch-registry/gem/db85f3f3-c56f-42bf-a9bd-12c5de1f2d31/eeffd3f2-012b-4ac2-91d6-60dc41ffb35f/
   specs:
     actioncable (5.2.3)
       actionpack (= 5.2.3)
@@ -260,6 +267,9 @@ PLATFORMS
 
 DEPENDENCIES
   active_model_serializers (~> 0.10.8)
+  activerecord (= 5.2.3)!
+  activestorage (= 5.2.3)!
+  activesupport (= 5.2.3)!
   awesome_print (~> 1.8)
   better_errors (~> 2.4)
   binding_of_caller (~> 0.8.0)
@@ -273,9 +283,11 @@ DEPENDENCIES
   factory_bot_rails (~> 4.11)
   faker (~> 1.9)
   listen (~> 3.1)
+  nokogiri (= 1.10.3)!
   pg (~> 1.1, >= 1.1.4)
   pry-rails
-  puma (~> 3.12)
+  puma (~> 3.12)!
+  rack (= 2.0.7)!
   rails (~> 5.2, >= 5.2.3)
   rails-controller-testing (~> 1.0)
   rspec-rails (~> 3.8)
@@ -289,6 +301,7 @@ DEPENDENCIES
   web-console (~> 3.7)
   webdrivers (~> 3.0)
   webpacker (~> 4.0)
+  websocket-driver (= 0.7.0)!
 
 RUBY VERSION
    ruby 2.6.1p33
